@@ -1,0 +1,20 @@
+{
+  "integration": "sd3",
+  "version": "0.4.19",
+  "installed_at": "2026-11-23T21:47:22.365492+00:00",
+  "files": {
+    ".sd3/scripts/powershell/check-prerequisites.ps1": "3be840ea0d8c3fc11181970fbad5abbe888999761297a644ff3f91c17d37d8f6",
+    ".sd3/scripts/powershell/common.ps1": "b2c61d8ad01bf1bb7c43bfa8e3f25ac005f4566360e1d92c0eb9266135e6a406",
+    ".sd3/scripts/powershell/create-new-feature.ps1": "e13d499822a5de32700c88b9ac6b4c8ebe137cd1aa9b76d1bcd471d9d3376d26",
+    ".sd3/scripts/powershell/setup-plan.ps1": "bcd5391f3b36c639d87c2b20944874becb62365a26291a06fff97212cd471637",
+    ".sd3/templates/brief-template.md": "bdba42b3835cbcc89f6c4434a3ad0eb065c3a7ec96235c6513c9641d4e9a5ab4",
+    ".sd3/templates/cdc-strategy-template.md": "28966cb63eee79613464e1400139d7a8261f5b5c751bb8380b2db8d7dea43e11",
+    ".sd3/templates/checklist-template.md": "d2a098238ab70c4755c3563f7f14ebe3666104519f1acb1aa201158e3c3af0b0",
+    ".sd3/templates/constitution-template.md": "29fc1837b20f493d302203554923322a245123b4be9ed5734d9e1af96cd5ef0b",
+    ".sd3/templates/model-template.md": "a29abdab90d79bc1a8ca99b69b93f3d2717a02614ea2c5b5903aad660d44e66d",
+    ".sd3/templates/plan-template.md": "c9622bef1396786027e7af80b15a00f0043774a7bd71b59a8026b68b65fed0e0",
+    ".sd3/templates/source-template.md": "a26de328fd3bdb2f5669ceaf8495b12cb148e06bfb98ad0ba48b988a1d7965a2",
+    ".sd3/templates/spec-template.md": "4adddbeab70083081bebc0e146ea84714beabffbd62384f2e9950eb0f8e84278",
+    ".sd3/templates/tasks-template.md": "d45bffc1c53d0b014b73b8a1b81c55ce8e173de7491ba1a6fb7b3e0693480138"
+  }
+}
