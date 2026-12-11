@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] The feature specification and measurable outcomes are complete and traceable.
+- [ ] Any new behavior has a test-first verification plan.
+- [ ] The proposed design is the smallest independently testable unit that meets the need.
+- [ ] Build, test, diagnostics, and rollback procedures are reproducible.
+- [ ] Security, secrets, privacy, compatibility, and dependency risks are addressed.
+- [ ] Any violations are listed with a rationale and rejected simpler alternative.
 
 ## Project Structure
 

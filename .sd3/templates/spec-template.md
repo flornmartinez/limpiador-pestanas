@@ -118,6 +118,14 @@
 - **DR-005 (Idempotency)**: [Re-run strategy: overwrite-by-partition, MERGE, append-only? What's the partition key?] Per Principle V.
 - **DR-006 (Data Quality)**: [DQ suites attached, severity classification, on-fail action.]
 
+## Constitution Compliance *(mandatory)*
+
+- [ ] Scope and success criteria follow specification-driven delivery.
+- [ ] Independent test scenarios cover every requested behavior.
+- [ ] The design preserves minimal coupling and avoids undocumented dependencies.
+- [ ] Security, privacy, secrets, and compatibility constraints are explicit.
+- [ ] Breaking changes include migration guidance, or the change is explicitly compatible.
+
 ## Success Criteria *(mandatory)*
 
 <!--

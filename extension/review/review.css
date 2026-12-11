@@ -1,0 +1,22 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f7f7f8; color: #202124; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+h1 { margin: 0 0 4px; }
+#threshold, #status { color: #5f6368; }
+.tab-card { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center;
+  background: white; border: 1px solid #dadce0; border-radius: 10px; padding: 16px; margin: 12px 0; }
+.tab-card.selected { outline: 2px solid #1a73e8; }
+.tab-title { margin: 0 0 6px; font-weight: 700; }
+.tab-url { margin: 0; color: #5f6368; overflow-wrap: anywhere; }
+.actions { display: flex; gap: 8px; }
+button { min-height: 40px; border-radius: 6px; border: 1px solid #dadce0; background: white; padding: 8px 12px; cursor: pointer; }
+button.primary { background: #1a73e8; color: white; border-color: #1a73e8; }
+button:focus-visible { outline: 3px solid #a8c7fa; outline-offset: 2px; }
+dialog { border: 0; border-radius: 12px; padding: 24px; max-width: 420px; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 8px; }
+@media (max-width: 640px) {
+  header, .tab-card { align-items: stretch; flex-direction: column; }
+  .tab-card { grid-template-columns: 1fr; }
+  .actions { flex-wrap: wrap; }
+}

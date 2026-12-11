@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configuración de inactividad</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>Período de inactividad</h1>
+    <p id="current">Período predeterminado: 720 horas (30 días)</p>
+    <form id="preferences-form" novalidate>
+      <label for="unit">Unidad</label>
+      <select id="unit" name="unit">
+        <option value="hours">Horas</option>
+        <option value="days">Días</option>
+      </select>
+      <label for="period">Cantidad</label>
+      <input id="period" name="period" inputmode="numeric" type="text" aria-describedby="range-help message">
+      <p id="range-help">Ingrese 1–8760 horas o 1–365 días.</p>
+      <button type="submit">Guardar período</button>
+      <p id="message" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

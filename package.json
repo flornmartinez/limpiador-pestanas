@@ -1,0 +1,15 @@
+{
+  "name": "limpiador-pestanas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "lint": "eslint extension tests eslint.config.js",
+    "build": "node scripts/build-extension.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.1",
+    "jsdom": "^27.2.0",
+    "vitest": "^4.0.14"
+  }
+}
